@@ -63,12 +63,12 @@ const heroSlides = [
 
 /* ── Brand data ─────────────────────────────────────────────────────────── */
 const industries = [
-  { icon: Banknote, label: "BFSI" },
-  { icon: ShoppingBag, label: "Retail & FMCG" },
-  { icon: Factory, label: "Manufacturing" },
-  { icon: HeartPulse, label: "Healthcare & Pharma" },
-  { icon: Cpu, label: "Technology" },
-  { icon: Building2, label: "Enterprise & Education" },
+  { icon: Banknote, label: "BFSI", href: "/industries/banking-and-finance" },
+  { icon: ShoppingBag, label: "Retail & FMCG", href: "/industries/retail-and-consumer" },
+  { icon: Factory, label: "Manufacturing", href: "/industries/manufacturing" },
+  { icon: HeartPulse, label: "Healthcare & Pharma", href: "/industries/pharma-and-healthcare" },
+  { icon: Cpu, label: "Technology", href: "/industries/telecom-and-it" },
+  { icon: Building2, label: "Enterprise & Education", href: "/industries/enterprise-and-education" },
 ];
 
 const differentiators = [
@@ -874,18 +874,22 @@ function IndustriesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.35, delay: i * 0.05 }}
-              className="group relative rounded-2xl bg-white border border-black/[0.06] px-4 pt-6 pb-7 text-center shadow-[0_16px_38px_-10px_rgba(30,27,24,0.2)] hover:-translate-y-1 hover:shadow-[0_24px_48px_-12px_rgba(255,94,13,0.28)] transition-all flex flex-col items-center justify-center min-h-[168px]"
             >
-              <div className="mx-auto h-16 w-16 rounded-full bg-[#FFF4EE] flex items-center justify-center shrink-0">
-                <ind.icon className="h-8 w-8 text-[#FF5E0D]" strokeWidth={1.65} />
-              </div>
-              <p className="mt-4 text-sm sm:text-[15px] font-semibold text-[#1E1B18] leading-snug">
-                {ind.label}
-              </p>
-              <span
-                aria-hidden="true"
-                className="absolute bottom-0 left-1/2 -translate-x-1/2 h-[3.5px] w-10 rounded-t-full bg-[#FF5E0D] group-hover:w-14 transition-all"
-              />
+              <Link
+                to={ind.href}
+                className="group relative rounded-2xl bg-white border border-black/[0.06] px-4 pt-6 pb-7 text-center shadow-[0_16px_38px_-10px_rgba(30,27,24,0.2)] hover:-translate-y-1 hover:shadow-[0_24px_48px_-12px_rgba(255,94,13,0.28)] transition-all flex flex-col items-center justify-center min-h-[168px]"
+              >
+                <div className="mx-auto h-16 w-16 rounded-full bg-[#FFF4EE] flex items-center justify-center shrink-0">
+                  <ind.icon className="h-8 w-8 text-[#FF5E0D]" strokeWidth={1.65} />
+                </div>
+                <p className="mt-4 text-sm sm:text-[15px] font-semibold text-[#1E1B18] group-hover:text-[#FF5E0D] transition-colors leading-snug">
+                  {ind.label}
+                </p>
+                <span
+                  aria-hidden="true"
+                  className="absolute bottom-0 left-1/2 -translate-x-1/2 h-[3.5px] w-10 rounded-t-full bg-[#FF5E0D] group-hover:w-14 transition-all"
+                />
+              </Link>
             </motion.div>
           ))}
         </div>

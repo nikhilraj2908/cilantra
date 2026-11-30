@@ -21,15 +21,18 @@ import {
   Gauge,
   Wrench,
   Lock,
+  GraduationCap,
+  Building2,
   type LucideIcon,
 } from "lucide-react";
 
-import aboutHero from "@/assets/about-hero.jpg";
-import aboutHow from "@/assets/about-how.jpg";
-import aboutDrives from "@/assets/about-drives.jpg";
+import indBanking from "@/assets/ind-banking.jpg";
+import indPharma from "@/assets/ind-pharma.jpg";
+import indTelecom from "@/assets/ind-telecom.jpg";
+import indAviation from "@/assets/ind-aviation.jpg";
+import indRetail from "@/assets/ind-retail.jpg";
+import indOilGas from "@/assets/ind-oilgas.jpg";
 import aboutWhy from "@/assets/about-why.jpg";
-import svcElearning from "@/assets/services-elearning-bg.jpg";
-import svcVr from "@/assets/services-vr-bg.jpg";
 
 export interface IndustrySolution {
   icon: LucideIcon;
@@ -81,7 +84,7 @@ export const INDUSTRIES: IndustryData[] = [
     heroHighlight: "Banking & Finance",
     heroSubtitle:
       "Equip your workforce with compliant, agile, and customer-centric learning experiences built for modern financial institutions — from AML/KYC readiness to FinTech adoption.",
-    heroImage: aboutHero,
+    heroImage: indBanking,
     overviewTitle: "Stay compliant, agile, and",
     overviewHighlight: "customer-ready.",
     overviewParagraphs: [
@@ -192,7 +195,7 @@ export const INDUSTRIES: IndustryData[] = [
     heroHighlight: "Pharma & Healthcare",
     heroSubtitle:
       "Deliver GxP-compliant, scientifically accurate, and engaging training programs for clinical, manufacturing, field sales, and hospital care teams.",
-    heroImage: aboutWhy,
+    heroImage: indPharma,
     overviewTitle: "Precision learning built for",
     overviewHighlight: "patient safety.",
     overviewParagraphs: [
@@ -303,7 +306,7 @@ export const INDUSTRIES: IndustryData[] = [
     heroHighlight: "Telecom & IT",
     heroSubtitle:
       "Accelerate technical onboarding, cloud & AI upskilling, and product rollouts across fast-moving engineering, support, and enterprise sales teams.",
-    heroImage: svcElearning,
+    heroImage: indTelecom,
     overviewTitle: "Keep pace with",
     overviewHighlight: "rapid innovation.",
     overviewParagraphs: [
@@ -414,7 +417,7 @@ export const INDUSTRIES: IndustryData[] = [
     heroHighlight: "Airlines & Aviation",
     heroSubtitle:
       "Train ground staff, cabin crew, and technical operations teams with immersive safety, SOP, and service-excellence modules built for zero-error environments.",
-    heroImage: svcVr,
+    heroImage: indAviation,
     overviewTitle: "Safety, precision, and",
     overviewHighlight: "service excellence.",
     overviewParagraphs: [
@@ -525,7 +528,7 @@ export const INDUSTRIES: IndustryData[] = [
     heroHighlight: "Retail & Consumer",
     heroSubtitle:
       "Empower store associates, merchandisers, and seasonal staff with fast, mobile-first product, POS, and customer-experience training.",
-    heroImage: aboutHow,
+    heroImage: indRetail,
     overviewTitle: "Turn every store visit into",
     overviewHighlight: "brand loyalty.",
     overviewParagraphs: [
@@ -636,7 +639,7 @@ export const INDUSTRIES: IndustryData[] = [
     heroHighlight: "Oil & Gas",
     heroSubtitle:
       "Deliver HSE-compliant, immersive 3D/VR, and technical operations training engineered for high-risk upstream, midstream, and downstream environments.",
-    heroImage: aboutDrives,
+    heroImage: indOilGas,
     overviewTitle: "High-reliability training for",
     overviewHighlight: "high-stakes operations.",
     overviewParagraphs: [
@@ -736,6 +739,228 @@ export const INDUSTRIES: IndustryData[] = [
     ctaTitle: "Ready to strengthen HSE and technical readiness across your sites?",
     ctaBody:
       "Connect with Cilantra to build immersive, auditable training for your energy workforce.",
+  },
+  {
+    slug: "manufacturing",
+    num: "07",
+    name: "Manufacturing",
+    tagline: "Precision on every shop floor.",
+    eyebrow: "Industry Solutions · Manufacturing",
+    heroTitle: "e-Learning Solutions for",
+    heroHighlight: "Manufacturing",
+    heroSubtitle:
+      "Standardize SOPs, machinery safety, and lean quality training across plants with interactive 3D visuals, VR simulations, and multilingual mobile modules.",
+    heroImage: indOilGas,
+    overviewTitle: "Safer floors, faster assembly,",
+    overviewHighlight: "zero defects.",
+    overviewParagraphs: [
+      "Modern manufacturing plants depend on consistent execution across shifts, assembly lines, and global sites. Paper manuals and shadowing alone slow down onboarding and increase error rates.",
+      "Cilantra builds visual 3D assembly guides, shop-floor safety training, and quality-control scenarios that get operators productive faster while protecting workplace safety.",
+    ],
+    overviewMetrics: [
+      { value: "3D", label: "Visual equipment & assembly walkthroughs" },
+      { value: "100%", label: "SOP & quality compliance standardization" },
+      { value: "Multi", label: "Multilingual floor-ready delivery" },
+    ],
+    challengesHeading: "Key Training Challenges in Manufacturing",
+    challengesSubheading:
+      "Eliminating downtime, safety incidents, and quality drift across shifts.",
+    challenges: [
+      {
+        title: "Complex Machinery & SOPs",
+        desc: "Operators need clear step-by-step visual instructions for setup, calibration, and changeover.",
+      },
+      {
+        title: "Shop-Floor Safety & EHS",
+        desc: "Lockout/tagout, PPE, and hazard awareness must be practiced without halting production.",
+      },
+      {
+        title: "High Shift & Seasonal Churn",
+        desc: "New plant associates must reach baseline safety and quality standards on day one.",
+      },
+      {
+        title: "Multilingual Plant Teams",
+        desc: "Training must translate cleanly across regional languages and low-text visual formats.",
+      },
+    ],
+    solutionsHeading: "Tailored Learning Solutions for Manufacturing",
+    solutionsSubheading:
+      "Built for plant operators, supervisors, and quality engineers.",
+    solutions: [
+      {
+        icon: Factory,
+        title: "Shop-Floor SOP & Lean Training",
+        desc: "Interactive modules standardizing assembly workflows, 5S practices, and defect prevention.",
+        tags: ["Lean / 5S", "SOP Mastery", "Quality"],
+      },
+      {
+        icon: ShieldCheck,
+        title: "EHS & Machinery Safety",
+        desc: "Scenario-based safety training covering LOTO, forklift safety, and emergency drills.",
+        tags: ["EHS", "LOTO", "Zero Harm"],
+      },
+      {
+        icon: Wrench,
+        title: "3D Maintenance & Troubleshooting",
+        desc: "Detailed 3D cutaway animations showing internal machine parts and repair sequences.",
+        tags: ["3D Animation", "Maintenance", "Visual"],
+      },
+      {
+        icon: Compass,
+        title: "VR Plant Walkthroughs",
+        desc: "Zero-risk virtual practice for hazardous zones and high-value equipment operation.",
+        tags: ["VR Labs", "Hands-On", "Zero Risk"],
+      },
+      {
+        icon: Users,
+        title: "Day-One Plant Onboarding",
+        desc: "Structured induction journeys bringing new operators up to speed rapidly across shifts.",
+        tags: ["Onboarding", "Shift Ready", "Consistent"],
+      },
+      {
+        icon: Zap,
+        title: "Multilingual Micro-Boosters",
+        desc: "Short visual refreshers designed for shop-floor tablets and pre-shift briefings.",
+        tags: ["Multilingual", "Microlearning", "Mobile"],
+      },
+    ],
+    formatsHeading: "How We Deliver for Manufacturing",
+    formats: [
+      {
+        icon: MonitorPlay,
+        title: "3D Assembly Explainers",
+        desc: "Clear visual sequences replacing dense paper manuals.",
+      },
+      {
+        icon: Compass,
+        title: "VR Safety Labs",
+        desc: "Safe virtual practice for high-risk equipment.",
+      },
+      {
+        icon: Zap,
+        title: "Shift Microlearning",
+        desc: "Bite-sized multilingual refreshers on tablets.",
+      },
+      {
+        icon: BookOpen,
+        title: "Interactive SOPs",
+        desc: "Trackable SCORM/xAPI modules for plant audits.",
+      },
+    ],
+    ctaTitle: "Ready to standardize safety and quality across your plants?",
+    ctaBody:
+      "Partner with Cilantra to build visual, multilingual training for your manufacturing workforce.",
+  },
+  {
+    slug: "enterprise-and-education",
+    num: "08",
+    name: "Enterprise & Education",
+    tagline: "Empowering capability at scale.",
+    eyebrow: "Industry Solutions · Enterprise & Education",
+    heroTitle: "e-Learning Solutions for",
+    heroHighlight: "Enterprise & Education",
+    heroSubtitle:
+      "Build scalable corporate academies, Moodle LMS ecosystems, and engaging digital curricula for enterprise L&D teams and higher-education institutions.",
+    heroImage: aboutWhy,
+    overviewTitle: "Connected learning for",
+    overviewHighlight: "lifelong growth.",
+    overviewParagraphs: [
+      "Large enterprises and educational institutions need cohesive learning ecosystems — combining custom interactive courses, intuitive Moodle LMS platforms, and measurable skill progression.",
+      "Cilantra partners end-to-end as your learning and technology studio, designing custom curricula, web/mobile portals, and 24/7 managed LMS environments.",
+    ],
+    overviewMetrics: [
+      { value: "99%", label: "Uptime-backed Moodle LMS & custom portals" },
+      { value: "1000+", label: "Hours of custom learning delivered" },
+      { value: "365d", label: "24/7 support & zero subcontracting" },
+    ],
+    challengesHeading: "Key Challenges in Enterprise & Education",
+    challengesSubheading:
+      "Scaling consistent, engaging digital learning across diverse cohorts.",
+    challenges: [
+      {
+        title: "Fragmented Learning Tools",
+        desc: "Disconnected content and legacy systems make tracking learner progress and ROI difficult.",
+      },
+      {
+        title: "Low Learner Engagement",
+        desc: "Static PDFs and recorded lectures lead to drop-offs without interactive reinforcement.",
+      },
+      {
+        title: "Curriculum Modernization",
+        desc: "Legacy Flash/SCORM libraries need conversion into responsive, mobile-ready HTML5.",
+      },
+      {
+        title: "Platform Reliability & Scale",
+        desc: "Peak enrollment and exam periods demand rock-solid LMS hosting and 24/7 support.",
+      },
+    ],
+    solutionsHeading: "Tailored Solutions for Enterprise & Education",
+    solutionsSubheading:
+      "Combining instructional design excellence with full-stack LMS engineering.",
+    solutions: [
+      {
+        icon: GraduationCap,
+        title: "Moodle LMS Setup & Customization",
+        desc: "Branded Moodle platforms, custom plugins, SSO integrations, and 24/7 administration.",
+        tags: ["Moodle LMS", "99% Uptime", "24/7 Support"],
+      },
+      {
+        icon: BookOpen,
+        title: "Custom Curriculum & Courseware",
+        desc: "Levels 1–3 interactive e-Learning crafted with SMEs for leadership, skills, and academics.",
+        tags: ["Levels 1–3", "SME Authored", "SCORM / xAPI"],
+      },
+      {
+        icon: Building2,
+        title: "Corporate Learning Academies",
+        desc: "Role-based capability frameworks aligning employee growth with business goals.",
+        tags: ["Enterprise L&D", "Role Paths", "Capability"],
+      },
+      {
+        icon: Gamepad2,
+        title: "Gamified Assessments & Badges",
+        desc: "Interactive challenges and certification tracks that boost completion rates.",
+        tags: ["Gamification", "Certifications", "Engagement"],
+      },
+      {
+        icon: MonitorPlay,
+        title: "Flash to HTML5 Modernization",
+        desc: "Seamless migration of legacy courses into modern, responsive web and mobile experiences.",
+        tags: ["HTML5", "Mobile Ready", "Modernization"],
+      },
+      {
+        icon: Cpu,
+        title: "Custom Web & Mobile Learning Apps",
+        desc: "Full-stack web portals and iOS/Android apps tailored to your learners.",
+        tags: ["Web & Mobile", "Full-Stack", "Scalable"],
+      },
+    ],
+    formatsHeading: "How We Deliver for Enterprise & Education",
+    formats: [
+      {
+        icon: GraduationCap,
+        title: "Managed Moodle LMS",
+        desc: "End-to-end setup, theming, and 24/7 engineering support.",
+      },
+      {
+        icon: BookOpen,
+        title: "Interactive Courseware",
+        desc: "Scenario-rich web and mobile modules built in-house.",
+      },
+      {
+        icon: Gamepad2,
+        title: "Gamified Learning",
+        desc: "Quizzes, leaderboards, and rewards that sustain momentum.",
+      },
+      {
+        icon: Zap,
+        title: "Microlearning Libraries",
+        desc: "Bite-sized skill boosters for continuous workplace learning.",
+      },
+    ],
+    ctaTitle: "Ready to build a modern learning academy or LMS?",
+    ctaBody:
+      "Talk to Cilantra about custom courseware, Moodle LMS, and full-stack learning platforms.",
   },
 ];
 

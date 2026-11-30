@@ -26,7 +26,7 @@ import {
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { Button } from "@/components/ui/button";
 
-import aboutHero from "@/assets/about-hero.jpg";
+import servicesHero from "@/assets/services-hero.jpg";
 
 interface BuildItem {
   icon: typeof BookOpen;
@@ -361,8 +361,8 @@ export default function ServicesPage() {
             >
               <div className="rounded-3xl overflow-hidden border-[5px] border-white shadow-[0_24px_60px_-20px_rgba(30,27,24,0.22)] aspect-[4/3] bg-[#FAF8F5]">
                 <img
-                  src={aboutHero}
-                  alt="Cilantra e-Learning and Technology leadership team"
+                  src={servicesHero}
+                  alt="Cilantra e-Learning and Technology studio"
                   className="h-full w-full object-cover"
                 />
               </div>
