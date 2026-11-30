@@ -165,7 +165,7 @@ export default function AboutPage() {
           className="pointer-events-none absolute -bottom-24 left-10 h-[320px] w-[320px] rounded-full bg-[#FF5E0D]/8 blur-3xl"
         />
         <div className="container-px mx-auto max-w-6xl relative z-10">
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, x: -18 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -231,7 +231,7 @@ export default function AboutPage() {
       {/* 3. What Drives Us */}
       <section className="section bg-[#F6F1EA] border-y border-[#E8E0D6]">
         <div className="container-px mx-auto max-w-6xl">
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -290,16 +290,16 @@ export default function AboutPage() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="lg:col-span-5 lg:h-full"
+              className="lg:col-span-5"
             >
-              <div className="relative lg:h-full">
+              <div className="relative">
                 {/* Subtle charcoal geometric accent behind top-right */}
                 <div
                   aria-hidden
                   className="hidden sm:block absolute -top-3.5 -right-3.5 h-24 w-24 rounded-2xl bg-[#1E1B18]"
                 />
                 {/* Crisp white-framed photo */}
-                <div className="relative z-10 rounded-3xl overflow-hidden border-[5px] border-white shadow-[0_24px_60px_-20px_rgba(30,27,24,0.22)] aspect-[4/5] lg:aspect-auto lg:h-full bg-white">
+                <div className="relative z-10 rounded-3xl overflow-hidden border-[5px] border-white shadow-[0_24px_60px_-20px_rgba(30,27,24,0.22)] aspect-[4/5] bg-white">
                   <img
                     src={aboutDrives}
                     alt="Professional presenting strategy to colleagues in glass meeting room"
@@ -332,7 +332,7 @@ export default function AboutPage() {
           className="pointer-events-none absolute -top-24 right-10 h-[320px] w-[320px] rounded-full bg-[#FF5E0D]/8 blur-3xl"
         />
         <div className="container-px mx-auto max-w-6xl relative z-10">
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, x: -18 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -389,7 +389,7 @@ export default function AboutPage() {
       {/* 5. Why Clients Choose Us */}
       <section className="section bg-[#F6F1EA] border-y border-[#E8E0D6]">
         <div className="container-px mx-auto max-w-6xl">
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, x: 18 }}
               whileInView={{ opacity: 1, x: 0 }}
