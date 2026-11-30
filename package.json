@@ -4,9 +4,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "tsc && vite build && npm --prefix backend install --omit=dev",
     "preview": "vite preview",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "start": "node backend/src/server.js"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",
