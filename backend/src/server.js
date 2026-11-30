@@ -48,13 +48,19 @@ app.use((err, _req, res, _next) => {
 });
 
 /* ── Boot ────────────────────────────────────────────────────────────── */
-const PORT = process.env.PORT ?? 5000;
+/* ── Boot ────────────────────────────────────────────────────────────── */
 
-connectDB().then(() => {
-  app.listen(PORT, () => {
-    console.log(`\n✅  Cilantra backend running on http://localhost:${PORT}`);
-    console.log(`   MongoDB: connected`);
-    console.log(`   CORS:    ${process.env.CLIENT_URL ?? "http://localhost:5173"}\n`);
+const PORT = process.env.PORT || 5000;
+
+connectDB()
+  .then(() => {
+    app.listen(PORT, "0.0.0.0", () => {
+      console.log(`\n✅ Cilantra backend running on port ${PORT}`);
+      console.log(`   MongoDB: connected`);
+      console.log(`   CORS: ${process.env.CLIENT_URL || "http://localhost:5173"}\n`);
+    });
+  })
+  .catch((error) => {
+    console.error("❌ Failed to connect to MongoDB:", error);
+    process.exit(1);
   });
-});
-
