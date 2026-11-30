@@ -15,8 +15,7 @@ async function connectDB() {
 
   const uri = process.env.MONGODB_URI;
   if (!uri) {
-    console.error("❌  MONGODB_URI not set. Add it to your .env file.");
-    process.exit(1);
+    throw new Error("MONGODB_URI not set. Add it to your environment variables.");
   }
 
   await mongoose.connect(uri);
