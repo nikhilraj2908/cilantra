@@ -14,9 +14,16 @@ app.set("trust proxy", 1);
 
 /* ── Security middleware ─────────────────────────────────────────────── */
 app.use(helmet({ contentSecurityPolicy: false }));
+const allowedOrigins = (process.env.CLIENT_URL ?? "http://localhost:5173")
+  .split(",")
+  .map((s) => s.trim().replace(/\/$/, ""));
+
 app.use(
   cors({
-    origin: process.env.CLIENT_URL ?? "http://localhost:5173",
+    origin: (origin, cb) => {
+      if (!origin || allowedOrigins.includes(origin)) return cb(null, true);
+      return cb(new Error("Not allowed by CORS"));
+    },
     credentials: true,
   }),
 );
