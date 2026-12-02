@@ -21,7 +21,9 @@ api.interceptors.response.use(
   (err) => {
     if (err.response?.status === 401) {
       localStorage.removeItem("cilantra_token");
-      window.location.href = "/auth";
+      if (window.location.pathname.startsWith("/admin")) {
+        window.location.href = "/auth";
+      }
     }
     return Promise.reject(err);
   },
